@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Barangay Management System</title>
+<link rel="stylesheet" href="welcome.css">
+<script>
+window.onload = function() {
+    var username = localStorage.getItem("username");
+    if(username) {
+        document.getElementById("username-display").innerText = username + "!";
+    }
+}
+</script>
+</head>
+
+<body>
+
+<div class="container">
+
+  
+    <div class="logos">
+        <img src="brgy.jpg.png" class="logo-main">
+      
+    </div>
+
+    <!-- WELCOME AREA -->
+    <div class="welcome-area">
+
+        <h1 id="welcome-text">Welcome <span id="username-display" class="underline"></span></h1>
+
+        <button class="user-btn">User</button>
+        
+
+        <a href="Administrator.html"><button class="administrator-btn">Administrator</button></a>
+
+
+
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Barangay Management System</title>
+<link rel="stylesheet" href="Register.css">
+<script>
+function saveUsername() {
+    var username = document.getElementById("username").value;
+    if(username.trim() !== "") {
+        localStorage.setItem("username", username);
+        window.location.href = "welcome.html";
+    } else {
+        alert("Please enter a username");
+    }
+}
+</script>
+</head>
+
+<body>
+
+<div class="container">
+
+  
+    <div class="logos">
+        <img src="brgy.jpg.png" class="logo-main">
+      
+    </div>
+
+    <!-- REGISTER BOX -->
+    <div class="register-area">
+
+        <h1>Enter Code</h1>
+
+        <input type="text" id="username" placeholder="Username">
+
+
+        <button class="enter-btn" onclick="saveUsername()">Enter</button>
+
+
+
+
+    </div>
+
+</div>
+
+</body>
+</html>
